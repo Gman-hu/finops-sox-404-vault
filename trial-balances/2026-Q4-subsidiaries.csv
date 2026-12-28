@@ -1,0 +1,7 @@
+entity_code,region,currency,local_revenue,local_cogs,local_cloud_compute,local_opex,usd_budget_ebitda
+NA-US-01,North America Enterprise Core,USD,1485000,242000,196000,564000,475000
+EMEA-DE-02,DACH & Continental Europe,EUR,815000,138000,112000,334000,262000
+UKI-GB-03,UK & Ireland FinOps Hub,GBP,518000,89500,68400,229000,218000
+APAC-SG-04,ASEAN & Singapore Hub,SGD,965000,164000,121000,389000,224000
+EAH-KE-05,East Africa Cloud Hub,KES,49850000,7920000,6850000,19400000,115000
+JPN-JP-06,Japan Enterprise FinOps,JPY,78400000,12900000,11400000,31800000,174000
